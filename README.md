@@ -44,7 +44,7 @@ python -m venv venv
 **2. Запуск окружения**
 Windows:
 ```bash
-venv\Scripts\activate
+venv\bin\activate
 ```
 Linux/MacOS:
 ```bash
